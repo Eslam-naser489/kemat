@@ -1,0 +1,37 @@
+@import "tailwindcss";
+@import "flowbite/src/themes/default";
+
+
+::-webkit-scrollbar {
+  width: 15px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #EB662B;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #dddddd;
+}
+
+.masonry {
+  column-count: 3;
+  column-gap: 24px;
+}
+
+.masonry-item {
+  break-inside: avoid;
+  margin-bottom: 24px;
+}
+
+@media (max-width: 1024px) {
+  .masonry {
+    column-count: 2;
+  }
+}
+
+@media (max-width: 640px) {
+  .masonry {
+    column-count: 1;
+  }
+}
